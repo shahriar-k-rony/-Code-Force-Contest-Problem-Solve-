@@ -1,4 +1,4 @@
-// _template.c — copy and rename to <ID>_<slug>.c (e.g., 158A_next_round.c)
+// _template.c
 #include <stdio.h>
 
 int main(void) {
